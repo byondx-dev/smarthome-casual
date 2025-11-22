@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+:root {
+  --color-white: #FFFFFF;
+  --color-soft-ivory: #F8F8F6;
+  --color-champagne-gold: #DCC7A1;
+  --color-soft-silver: #DDE1E7;
+  --color-soft-blue: #D5E4FF;
+  --color-graphite: #1A1A1A;
+  --color-medium-gray: #777777;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--color-white);
+  color: var(--color-graphite);
+}
+
+h1 {
+  font-size: 3.5rem;
+  font-weight: 300;
+  line-height: 1.2;
+}
+
+h2 {
+  font-size: 2.5rem;
+  font-weight: 300;
+  line-height: 1.3;
+}
+
+h3 {
+  font-size: 1.5rem;
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+p {
+  font-size: 1.125rem;
+  font-weight: 300;
+  line-height: 1.7;
+  color: var(--color-medium-gray);
+}
+
+* {
+  box-sizing: border-box;
+}
