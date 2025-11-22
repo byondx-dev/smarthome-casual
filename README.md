@@ -1,11 +1,41 @@
 
-  # Modern Smart Home Website
+# Modern Smart Home Website
 
-  This is a code bundle for Modern Smart Home Website. The original project is available at https://www.figma.com/design/6BqAt6k6WuQhqGzyytnQJi/Modern-Smart-Home-Website.
+Marketing-Landingpage für smarte Gebäudeautomation auf Basis von React und Vite. Das Design lehnt sich an den ursprünglichen Figma-Entwurf an: https://www.figma.com/design/6BqAt6k6WuQhqGzyytnQJi/Modern-Smart-Home-Website.
 
-  ## Running the code
+## Inhalt & Features
+- Hero-Bereich mit CTA für Beratung und Leistungsübersicht
+- Interaktives Haus-Modell mit klickbaren Hotspots (Sicherheit, Licht, Klima, Energie)
+- Technologie- und Testimonials-Sektion sowie Kontaktformular
+- Komponentenbasierte Struktur mit Tailwind-Styles und Radix-/Lucide-Icons
 
-  Run `npm i` to install the dependencies.
+## Projektstruktur
+```
+src/
+  App.tsx            // Seitengerüst
+  components/        // UI-Abschnitte (Hero, InteractiveHouse, Contact, etc.)
+  styles/            // Farb- und Typo-Variablen
+  index.css          // Globale Styles inkl. Tailwind-Direktiven
+  main.tsx           // React-Entry-Point
+  Attributions.md    // Quellenhinweise für Assets
+```
 
-  Run `npm run dev` to start the development server.
-  
+## Voraussetzungen
+- Node.js >= 18
+- npm (oder ein kompatibler Paketmanager)
+
+## Lokale Entwicklung
+```bash
+npm install
+npm run dev
+```
+Der Dev-Server läuft standardmäßig unter `http://localhost:5173`.
+
+## Produktion-Build
+```bash
+npm run build
+```
+Der optimierte Output liegt danach im `dist/`-Ordner.
+
+## Assets & Credits
+Bild- und Icon-Quellen sind in `src/Attributions.md` dokumentiert. Bitte beachten, wenn weitere Assets ergänzt werden.
